@@ -83,11 +83,12 @@ protected List<ImGuiWindow> initImGui() {
                     () -> {
                         // Code for GUI functionality goes here
                     },
-                    true, 
-// This Is CanClose, if it's true it means you can close the window, if it's false it means you can't close the window
+                    // This Is CanClose, if it's true it means you can close the window, if it's false it means you can't close the window
+                    true,
+                    // ImGuiWindowFlags. For Now is None. But There are alot of Stuff you can use to customize your own unique GUI! 
                     ImGuiWindowFlags.None 
-// ImGuiWindowFlags. For Now is None. But There are alot of Stuff you can use to customize your own unique GUI!
             )
+            // any other windows you want to create
     );
 }
 ```

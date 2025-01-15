@@ -14,7 +14,7 @@ First, create a new class in your **CLIENT** folder. This folder is typically wh
 For this example, let’s create a class called `myscreen`.  
 
 Here’s an example folder structure:  
-src/ ├── client/ │ ├── java/ │ ├── Your Package Name/ │ ├── myscreen.java
+`src/client/java/Your Package Name/myscreen.java`
 
 ---
 
@@ -82,6 +82,7 @@ protected List<ImGuiWindow> initImGui() {
                     Text.literal("Welcome To My Amazing Window!"), // This is Window Name
                     () -> {
                         // Code for GUI functionality goes here
+                        ImGui.text("Welcome To My Amazing Window!")
                     },
                     // This Is CanClose, if it's true it means you can close the window, if it's false it means you can't close the window
                     true,
@@ -122,6 +123,7 @@ public class myscreen extends ImGuiScreen {
                         Text.literal("Welcome To My Amazing Window!"),
                         () -> {
                             // Code for GUI functionality goes here
+                            ImGui.text("Welcome To My Amazing Window!")
                         },
                         true,
                         ImGuiWindowFlags.None
